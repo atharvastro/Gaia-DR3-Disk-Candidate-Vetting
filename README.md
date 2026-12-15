@@ -1,42 +1,45 @@
-Gaia DR3 Astrometric Vetting for Disk Detective Candidates
-
-
-
-A Python-based astrophysical vetting script built with astroquery and astropy to cross-match candidate circumstellar disk host stars from NASA's Disk Detective project against live ESA Gaia DR3 astrometric data and filter out unresolved binary false positives.
-
-
-
-Key Catch: Unresolved Binary Detection (RUWE = 9.86)
-
-
-
-Visually, Subject 117081091 (WISE J091619.59-724616.5) appears clean, round, and centered across optical and near-infrared frames, with no entry in SIMBAD (#nosimbad). However, follow-up astrometric querying against ESA Gaia DR3 revealed a high Renormalised Unit Weight Error (RUWE = 9.86, well above the single-star threshold of 1.4), flagging it as a likely unresolved close binary system rather than a true single-star debris disk host.
-
-
-
-Vetting Result
+🔭 Gaia DR3 Astrometric Vetting for Disk Detective Candidates
 
 
 
 
+An automated Python astrophysical vetting pipeline built with astroquery and astropy to cross-match candidate circumstellar disk host stars from NASA's Disk Detective project against live ESA Gaia DR3 astrometric data—filtering out unresolved close-binary false positives before telescope follow-up.
 
-Subject ID	WISE ID	Gaia Parallax (mas)	Gaia RUWE	Vetting Status
+🎯 Why Astrometric Vetting Matters
 
+In debris-disk searches, unresolved binary stars can mimic the infrared excess (W3/W4) and clean point-source appearance of a single star hosting a planet-forming disk. By querying Gaia DR3 astrometry directly via TAP cone search, this pipeline verifies:
+• Stellar Distance (Parallax > 0.5 mas): Confirms the target is a genuine Galactic star rather than a background extragalactic contaminant.
+• Single-Star Stability (RUWE < 1.4): Uses the Renormalised Unit Weight Error to detect subtle astrometric wobble caused by an unseen companion star.
+
+🚨 Highlighted Catch: Unresolved Binary Detection (RUWE = 9.86)
+
+• Target: Subject 117081091 (WISE J091619.59-724616.5 | RA: 139.0816610, Dec: -72.7712592)
+• Visual & Catalog Check: Clean, round, and centered across SkyMapper and 2MASS frames, with no prior entry in SIMBAD (#nosimbad).
+• Gaia DR3 Discovery: Live TAP cross-matching revealed RUWE = 9.86 (nearly 7× above the 1.4 single-star threshold), flagging the source as a likely unresolved close binary system rather than a single-star debris disk host.
+
+Subject ID	WISE ID	Coordinates (ICRS)	Parallax (mas)	Gaia RUWE	Vetting Verdict
 117081091
-
-&#x09;J091619.59-724616.5	1.510	9.86	FLAG (Possible Binary - High RUWE)
-
+	J091619.59-724616.5	139.0817, -72.7713	1.510	9.86	🚩 FLAG (Possible Binary — High RUWE)
 
 
+⚙️ Quick Start
 
 
-Requirements
+1. Install Dependencies
 
+bash
+pip install astroquery astropy
+Use code with caution.
 
+2. Run the Vetting Pipeline
 
-• Python 3.10+
+bash
+python verify_my_5_candidates.py
+Use code with caution.
+The script prints a live console table and exports a UTC-timestamped audit log (verified_candidates_log.csv) for reproducible candidate tracking.
 
-• astroquery
+🛠️ Tech Stack
 
-• astropy
-
+• Language: Python 3.10+
+• Astronomical Libraries: astroquery.gaia (ESA TAP+), astropy.coordinates, astropy.units
+• Data Logging: Built-in csv & datetime (UTC)
