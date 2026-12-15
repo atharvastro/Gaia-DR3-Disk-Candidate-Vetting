@@ -21,6 +21,8 @@ Subject ID	WISE ID	Coordinates (ICRS)	Parallax (mas)	Gaia RUWE	Vetting Verdict
 117081091
 	J091619.59-724616.5	139.0817, -72.7713	1.510	9.86	🚩 FLAG (Possible Binary — High RUWE)
 
+<img width="1148" height="232" alt="AdobeExpressPhotos_96161bea95764f83a9f7c0b7def61290_CopyEdited" src="https://github.com/user-attachments/assets/4d0527f1-03ea-4f7e-9e4a-c9d0d9433ea7" />
+
 
 ⚙️ Quick Start
 
