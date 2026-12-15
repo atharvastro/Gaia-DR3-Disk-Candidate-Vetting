@@ -1,0 +1,2 @@
+Timestamp_UTC,Subject_ID,WISE_ID,RA_deg,Dec_deg,Parallax_mas,RUWE,Vetting_Status
+2026-12-15 13:45:58 UTC,117081091,J091619.59-724616.5,139.081661,-72.7712592,1.5102,9.865,FLAG (Possible Binary - High RUWE)
