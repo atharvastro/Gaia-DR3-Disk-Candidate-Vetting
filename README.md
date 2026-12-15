@@ -1,10 +1,9 @@
 # 🔭 Gaia DR3 Astrometric Vetting for Disk Detective Candidates
 
-![Python](https://shields.io)
-![Astropy](https://shields.io)
-![ESA Gaia DR3](https://shields.io)
-![NASA Zooniverse](https://shields.io)
-
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python&logoColor=white)
+![Astropy](https://img.shields.io/badge/Astropy-Powered-orange?style=flat-square)
+![ESA Gaia DR3](https://img.shields.io/badge/Archive-ESA%20Gaia%20DR3-blueviolet?style=flat-square)
+![NASA Zooniverse](https://img.shields.io/badge/Citizen%20Science-NASA%20Disk%20Detective-success?style=flat-square)
 
 An automated Python astrophysical vetting pipeline built with `astroquery` and `astropy` to cross-match candidate circumstellar disk host stars from **NASA's Disk Detective** project against live **ESA Gaia DR3** astrometric data—filtering out unresolved close-binary false positives and verifying clean single-star hosts before telescope follow-up.
 
