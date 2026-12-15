@@ -5,6 +5,7 @@
 ![ESA Gaia DR3](https://shields.io)
 ![NASA Zooniverse](https://shields.io)
 
+
 An automated Python astrophysical vetting pipeline built with `astroquery` and `astropy` to cross-match candidate circumstellar disk host stars from **NASA's Disk Detective** project against live **ESA Gaia DR3** astrometric data—filtering out unresolved close-binary false positives and verifying clean single-star hosts before telescope follow-up.
 
 ---
@@ -16,13 +17,14 @@ In debris-disk searches, unresolved binary stars can mimic the infrared excess (
 
 ---
 
-## ✅ TYGO-Submitted Single-Star Candidates (`PASS`)
-Verified round and centered across Pan-STARRS, 2MASS, and inverted `unWISE1–3` frames with zero nearby Gaia neighbors within 5" and no prior SIMBAD entry (`#nosimbad`). Submitted to NASA's **Think-You've-Got-One (TYGO)** follow-up queue:
+## 🔭 TYGO-Submitted Candidates (Awaiting Team Vetting)
+Passed initial visual (Pan-STARRS, 2MASS, inverted `unWISE1–3`) and ESA Gaia DR3 single-star astrometric checks (`RUWE < 1.4`, zero neighbors within 5", `#nosimbad`), and submitted to NASA's **Think-You've-Got-One (TYGO)** follow-up queue:
 
-| Subject ID | WISE ID | Coordinates (ICRS) | Parallax (mas) | Gaia RUWE | Vetting Verdict |
+| Subject ID | WISE ID | Coordinates (ICRS) | Parallax (mas) | Gaia RUWE | Pipeline Status |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **117081780** | `J231612.26+674919.3` | `349.0511, +67.8221` | `1.4930 ± 0.0118` | **`1.03`** | ✅ **PASS** (TYGO Submitted) |
-| **TYGO-2** | `J230708.23+661619.5` | `346.7843, +66.2721` | `1.5046 ± 0.0102` | **`0.94`** | ✅ **PASS** (TYGO Submitted) |
+| **117081780** | `J231612.26+674919.3` | `349.0511, +67.8221` | `1.4930 ± 0.0118` | **`1.03`** | 🟡 **TYGO Submitted** (Awaiting Review) |
+| **117081240** | `J230708.23+661619.5` | `346.7843, +66.2721` | `1.5046 ± 0.0102` | **`0.94`** | 🟡 **TYGO Submitted** (Awaiting Review) |
+
 
 ---
 
