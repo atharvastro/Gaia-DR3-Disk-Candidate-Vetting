@@ -8,6 +8,9 @@
 An automated Python astrophysical vetting pipeline built with `astroquery` and `astropy` to cross-match candidate circumstellar disk host stars from **NASA's Disk Detective** project against live **ESA Gaia DR3** astrometric data—filtering out unresolved close-binary false positives, background galaxies, and neighbor contamination before telescope follow-up.
 
 ---
+⚠️ Caution — Visual Verification First:
+Never rely blindly on a PASS! output alone. A low RUWE only confirms single-star astrometry—it cannot detect extended infrared cirrus, diffraction spikes, or faint outer-circle contamination in unWISE3. Always inspect all optical (Pan-STARRS/SkyMapper), 2MASS, and inverted unWISE1–3 frames with your eyes first before running check_star.py or submitting to the TYGO form.
+
 
 ## 🎯 Why Astrometric Vetting Matters
 In debris-disk searches, unresolved binary stars and background contaminants can mimic the infrared excess (`W3/W4`) and clean point-source appearance of a single star hosting a planet-forming disk. By querying **Gaia DR3** astrometry directly via TAP cone search (`5"` radius), this pipeline verifies:
