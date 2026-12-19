@@ -48,7 +48,7 @@ Passed initial visual (Pan-STARRS, 2MASS, inverted `unWISE1–3`) and ESA Gaia D
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com
+git clone https://github.com/atharvastro/Gaia-DR3-Disk-Candidate-Vetting.git
 cd Gaia-DR3-Disk-Candidate-Vetting
 ```
 
